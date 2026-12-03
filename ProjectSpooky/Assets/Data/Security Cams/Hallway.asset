@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: Hallway
   m_EditorClassIdentifier: Assembly-CSharp::CameraDataSO
   cameraTexture: {fileID: 21300000, guid: fd3ecf922ba4cdc47beb3c2329591c67, type: 3}
-  room: 3
+  room: 2
