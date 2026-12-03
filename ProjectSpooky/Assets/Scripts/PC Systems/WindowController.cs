@@ -20,8 +20,7 @@ public class WindowController:MonoBehaviour
     [Header("Defaults")]
     [SerializeField] private Vector2 defaultWindowSize;
 
-    [Header("Desktop Icons")]
-    [SerializeField] private Button recycleBinIcon;
+ 
 
     private bool windowsOpen;
     private bool uiActive;
@@ -58,8 +57,7 @@ public class WindowController:MonoBehaviour
                 Debug.LogError($"Duplicate window type {window.GetType().Name} on {window.name}", window);
             window.gameObject.SetActive(false);
         }
-
-        recycleBinIcon.onClick.AddListener(() => Open<RecycleBinWindow>());
+        Open<DesktopWindow>();
     }
     private void InitializeWindowLibrary()
     {
