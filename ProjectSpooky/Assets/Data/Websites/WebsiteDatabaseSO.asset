@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WebsiteDatabaseSO
   websites:
   - {fileID: 11400000, guid: 04659b0ecc3eb1c4c9401d1cfc6045ef, type: 2}
+  - {fileID: 11400000, guid: 4166ad1ef46312a4f97d7734b32a3569, type: 2}
