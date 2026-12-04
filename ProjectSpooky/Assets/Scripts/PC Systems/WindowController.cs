@@ -12,10 +12,8 @@ public class WindowController:MonoBehaviour
     private readonly Dictionary<Type, Window> windows = new();
     private Stack<Window>[] layers;
 
-    private Dictionary<IconSO, WindowSO> windowLibrary = new();
     public static WindowController Instance;
     [Header("Libraries")]
-    [SerializeField] private IconLibrarySO iconLibarary;
 
     [Header("Defaults")]
     [SerializeField] private Vector2 defaultWindowSize;
@@ -59,11 +57,7 @@ public class WindowController:MonoBehaviour
         }
         Open<DesktopWindow>();
     }
-    private void InitializeWindowLibrary()
-    {
-        windowLibrary.Clear();
-        windowLibrary = iconLibarary.GetDictionary();
-    }
+   
     public T Open<T>(Action<T> setup = null) where T : Window
     {
 
