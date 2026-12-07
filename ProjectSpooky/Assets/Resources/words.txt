@@ -1,0 +1,10 @@
+apple
+banana
+orange
+mango
+carrot
+punch
+desk
+chair
+mouse
+keyboard
