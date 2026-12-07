@@ -12,5 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dcd2c057001bf2f409cb42524e3c07aa, type: 3}
   m_Name: DotLinkConfig
   m_EditorClassIdentifier: Assembly-CSharp::DotLinkConfig
-  gridSize: {x: 0, y: 0}
-  dotConfigs: []
+  gridSize: {x: 5, y: 5}
+  dotConfigs:
+  - color: {r: 0.9622642, g: 0.004538993, b: 0.004538993, a: 1}
+    posA: {x: 0, y: 0}
+    posB: {x: 2, y: 2}
+  - color: {r: 1, g: 0.9795611, b: 0, a: 1}
+    posA: {x: 1, y: 0}
+    posB: {x: 3, y: 2}
