@@ -20,6 +20,7 @@ public class LaserGrid:MonoBehaviour
         GridLayoutGroup g = gridParent.GetOrAddComponent<GridLayoutGroup>();
         g.constraint = GridLayoutGroup.Constraint.FixedColumnCount;
         g.constraintCount = gridSize.x;
+        g.startCorner = GridLayoutGroup.Corner.LowerLeft;
         for(int i = 0; i < gridSize.x * gridSize.y; i++)
         {
             RectTransform rect = Instantiate(gridCellPrefab, gridParent).GetComponent<RectTransform>();
@@ -41,6 +42,7 @@ public class LaserGrid:MonoBehaviour
         {
             return false;
         }
+        entity.cell = cell;
         return true;
     }
 
