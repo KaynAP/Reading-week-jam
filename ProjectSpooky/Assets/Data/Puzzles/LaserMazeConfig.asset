@@ -12,9 +12,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 81b4a576d0fa5f3478eaafda7f623f14, type: 3}
   m_Name: LaserMazeConfig
   m_EditorClassIdentifier: Assembly-CSharp::LaserMazeConfig
-  gridSize: {x: 6, y: 6}
+  gridSize: {x: 8, y: 6}
   laserSpawns:
   - cell: {x: 3, y: 0}
     startingDirection: 0
   mirrorSpawns:
-  - {x: 3, y: 4}
+  - cell: {x: 3, y: 4}
+    direction: 2
+  - cell: {x: 7, y: 4}
+    direction: 0
+  - cell: {x: 7, y: 1}
+    direction: 2
+  goalSpawns:
+  - {x: 0, y: 1}
+  obstacleSpawns: []

@@ -18,5 +18,8 @@ MonoBehaviour:
     posA: {x: 0, y: 0}
     posB: {x: 2, y: 2}
   - color: {r: 1, g: 0.9795611, b: 0, a: 1}
+    posA: {x: 1, y: 4}
+    posB: {x: 4, y: 2}
+  - color: {r: 0.9842081, g: 0.3066038, b: 1, a: 1}
     posA: {x: 1, y: 0}
-    posB: {x: 3, y: 2}
+    posB: {x: 3, y: 3}

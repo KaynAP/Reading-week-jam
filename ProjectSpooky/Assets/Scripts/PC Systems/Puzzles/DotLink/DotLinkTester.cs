@@ -5,8 +5,7 @@ public class DotLinkTester:MonoBehaviour
     public DotLinkConfig config;
     public DotLinkManager player;
 
-    [ContextMenu("Init")]
-    public void Init()
+    public void Start()
     {
         player.StartPuzzle(config);
     }

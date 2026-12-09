@@ -5,8 +5,7 @@ public class LaserMazeTester:MonoBehaviour
     public LaserMazeConfig config;
     public LaserMazeManager manager;
 
-    [ContextMenu("Test")]
-    public void Test()
+    public void Start()
     {
         manager.InitializeMaze(config);
     }

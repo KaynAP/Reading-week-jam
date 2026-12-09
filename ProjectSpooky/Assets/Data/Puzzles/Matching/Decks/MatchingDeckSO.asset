@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 629c934c8d9e50c42ae30ea7143dba9a, type: 3}
+  m_Name: MatchingDeckSO
+  m_EditorClassIdentifier: Assembly-CSharp::MatchingDeckSO
+  cards:
+  - id: 0
+    card: {fileID: 11400000, guid: daa5d59e5104bd94f82e8e9354b6d2ec, type: 2}
+  - id: 1
+    card: {fileID: 11400000, guid: b13a71bcd26a49d40a65813b82753305, type: 2}
+  - id: 2
+    card: {fileID: 11400000, guid: 3211b70f73f8aa0408ad76a210d7c39e, type: 2}
+  - id: 3
+    card: {fileID: 11400000, guid: 31451afd76aa4fe4e930605cd510f6ec, type: 2}
+  - id: 4
+    card: {fileID: 11400000, guid: 542d46be8b29f094bbaa369e4ae7ee57, type: 2}
+  - id: 5
+    card: {fileID: 11400000, guid: 771ae02403773494295795a791c04aca, type: 2}
