@@ -3368,7 +3368,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ComputerRoom
   roomVisuals: {fileID: 1585464202}
   transitionButtons:
-  - button: {fileID: 0}
+  - button: {fileID: 1420589626}
     targetRoom: {fileID: 1443599780}
 --- !u!1 &592052322
 GameObject:
