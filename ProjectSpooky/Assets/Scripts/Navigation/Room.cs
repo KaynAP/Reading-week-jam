@@ -6,6 +6,7 @@ public abstract class Room:MonoBehaviour
 {
     public GameObject roomVisuals;
     public List<TransitionButton> transitionButtons = new List<TransitionButton>();
+    public RoomData roomData;
     public void EnterRoom()
     {
         SetRoomAttributes(true);
@@ -13,6 +14,7 @@ public abstract class Room:MonoBehaviour
         {
             tb.button.onClick.AddListener(() => NavigationController.Instance.ChangeRooms(tb.targetRoom));
         }
+        roomData.InitializeRoomData();
         OnEnter();
     }
 
@@ -22,6 +24,7 @@ public abstract class Room:MonoBehaviour
         {
             tb.button.onClick.RemoveListener(() => NavigationController.Instance.ChangeRooms(tb.targetRoom));
         }
+        roomData.DeinitializeRoomData();
         SetRoomAttributes(false);
         OnExit();
     }

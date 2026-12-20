@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c9a72e48cadd924a91b44de17e2d8ae, type: 3}
+  m_Name: QuestSO
+  m_EditorClassIdentifier: Assembly-CSharp::QuestSO
+  questName: Get The First Clue
+  goals:
+  - {fileID: 11400000, guid: 6b58d8db920fa1c4782041f66b68a5b1, type: 2}
+  - {fileID: 11400000, guid: 4c9478404c4d8b747b2942b643a8d14c, type: 2}
+  initialGoalID: 0
