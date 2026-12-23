@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 772cd1a1e8ab0134fafe9c9b942a83c9, type: 3}
+  m_Name: SocialMediaUserSO
+  m_EditorClassIdentifier: Assembly-CSharp::SocialMediaUserSO
+  userNames:
+  - profileName: john d veloper
+    handle: '@JohnDVeloper'
+    profilePicture: {fileID: 21300000, guid: 0592757f5b8e7b448b63186997d5f6bb, type: 3}
+  - profileName: John D Eeznuts
+    handle: '@JohnEeznuts'
+    profilePicture: {fileID: 21300000, guid: 0592757f5b8e7b448b63186997d5f6bb, type: 3}
+  - profileName: John D Scord
+    handle: '@JohnScord'
+    profilePicture: {fileID: 21300000, guid: 0592757f5b8e7b448b63186997d5f6bb, type: 3}
