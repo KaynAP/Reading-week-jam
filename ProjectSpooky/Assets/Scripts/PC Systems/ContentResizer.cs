@@ -10,6 +10,11 @@ public class ContentResizer : MonoBehaviour
     {
         siteLoadedEvent.OnEventRaised += Resize;
     }
+
+    private void OnDestroy()
+    {
+        siteLoadedEvent.OnEventRaised -= Resize;
+    }
     public void Resize()
     {
         Debug.Log("resize");
@@ -21,10 +26,8 @@ public class ContentResizer : MonoBehaviour
         {
             if (!child.gameObject.activeSelf) continue;
 
-            // Child bounds in content's local space
             Bounds b = RectTransformUtility.CalculateRelativeRectTransformBounds(content, child);
 
-            // Distance from the top edge of content down to the child's bottom edge
             float bottomFromTop = content.rect.yMax - b.min.y;
 
             if (bottomFromTop > lowestPoint)

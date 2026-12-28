@@ -27,7 +27,8 @@ public class SocialMediaController : MonoBehaviour
     private void Awake()
     {
         InitLibraries();
-        StartGeneration();
+        if(posts == null) StartGeneration();
+        LoadPosts();
     }
 
     private void StartGeneration()
@@ -36,7 +37,11 @@ public class SocialMediaController : MonoBehaviour
         generator.Initialize(textPosts, comments, images, userData);
         generator.GenerateWebsite();
         posts = generator.content.posts;
+       
+    }
 
+    private void LoadPosts()
+    {
         foreach (var post in posts)
         {
             if (post is SocialMediaTextPost textPost)
